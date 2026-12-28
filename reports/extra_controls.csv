@@ -1,0 +1,9 @@
+control_id,control_kind,family,field,path,output_height,output_width,valid_interior,max_epe_interior,mean_epe_interior,bad_fraction_interior,valid_full,max_epe_full,bad_fraction_full,false_positive
+identity__constant_translation__generic_mask,identity,identity,constant_translation,generic_mask,48,64,1924,5.953174160240763e-08,5.9531740546739065e-08,0.0,2700,5.953174160240763e-08,0.0,False
+identity__linear_axis__generic_mask,identity,identity,linear_axis,generic_mask,48,64,1872,1.639268856391272e-07,9.138607844507506e-08,0.0,2700,1.666346751853889e-07,0.0,False
+identity__constant_translation__vector_aware,identity,identity,constant_translation,vector_aware,48,64,1924,5.953174160240763e-08,5.9531740546739065e-08,0.0,2700,5.953174160240763e-08,0.0,False
+identity__linear_axis__vector_aware,identity,identity,linear_axis,vector_aware,48,64,1872,1.639268856391272e-07,9.138607844507506e-08,0.0,2700,1.666346751853889e-07,0.0,False
+common_origin_crop__constant_translation__generic_mask,common_origin_crop,common_origin_crop,constant_translation,generic_mask,34,50,874,5.953174072197449e-08,5.953174051253425e-08,0.0,1426,5.953174072197449e-08,0.0,False
+common_origin_crop__linear_axis__generic_mask,common_origin_crop,common_origin_crop,linear_axis,generic_mask,34,50,836,1.639268856391272e-07,9.608590195224729e-08,0.0,1380,1.639268856391272e-07,0.0,False
+common_origin_crop__constant_translation__vector_aware,common_origin_crop,common_origin_crop,constant_translation,vector_aware,34,50,874,5.953174072197449e-08,5.953174051253425e-08,0.0,1426,5.953174072197449e-08,0.0,False
+common_origin_crop__linear_axis__vector_aware,common_origin_crop,common_origin_crop,linear_axis,vector_aware,34,50,836,1.639268856391272e-07,9.608590195224729e-08,0.0,1380,1.639268856391272e-07,0.0,False

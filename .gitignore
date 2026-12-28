@@ -1,0 +1,19 @@
+# Python / tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+build/
+dist/
+
+# Local runtime artifacts (never committed)
+.runtime/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,1549 @@
+{
+  "attribution": {
+    "albumentations_version": "2.0.8",
+    "attribution": "Observed failures are generic-mask-target misuse: the flow array was passed as a generic mask, which resamples values spatially without vector component sign/scale/offset operations. The pinned albumentations==2.0.8 release exposes no displacement/vector-field target API in dir(albumentations), so this experiment does not test or impugn Albumentations' later (2.6.2) vector-field support.",
+    "has_vector_field_api": false,
+    "public_vector_field_names": [],
+    "tested_library_vector_field_path": false,
+    "tested_paths": [
+      "generic-mask target (mask=flow)",
+      "vector-aware reference path"
+    ]
+  },
+  "cases": [
+    {
+      "diagnosis": {
+        "candidate_max_epe": {
+          "identity": 6.224593631528961,
+          "negate_dx": 5.953174160240763e-08,
+          "negate_dy": 8.069162793760892,
+          "offset_crop_origin": 6.224593631528961,
+          "scale_xy": 6.224593631528961
+        },
+        "diagnosed_description": "negate horizontal displacement component (u -> -u)",
+        "diagnosed_operation": "negate_dx",
+        "diagnosis_correct": true,
+        "expected_operation": "negate_dx",
+        "repair_max_epe": 5.953174160240763e-08,
+        "repair_within_tolerance": true,
+        "violated_operation": "horizontal displacement sign negation (u -> -u)"
+      },
+      "family": "horizontal_flip",
+      "field": "constant_translation",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 2700,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 6.224593631528961,
+        "mean_epe": 6.224593631528958,
+        "p95_epe": 6.224593631528961,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "horizontal_flip__constant_translation__generic_mask",
+      "interior": {
+        "bad_correspondences": 1924,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 6.224593631528961,
+        "mean_epe": 6.224593631528958,
+        "p95_epe": 6.224593631528961,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "family": "horizontal_flip",
+      "field": "constant_translation",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 5.953174160240763e-08,
+        "mean_epe": 5.95317404726399e-08,
+        "p95_epe": 5.953174160240763e-08,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "horizontal_flip__constant_translation__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 5.953174160240763e-08,
+        "mean_epe": 5.953174034642048e-08,
+        "p95_epe": 5.953174072197449e-08,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "diagnosis": {
+        "candidate_max_epe": {
+          "identity": 7.596663435625524,
+          "negate_dx": 1.639268856391272e-07,
+          "negate_dy": 10.540724703634426,
+          "offset_crop_origin": 7.596663435625524,
+          "scale_xy": 7.596663435625524
+        },
+        "diagnosed_description": "negate horizontal displacement component (u -> -u)",
+        "diagnosed_operation": "negate_dx",
+        "diagnosis_correct": true,
+        "expected_operation": "negate_dx",
+        "repair_max_epe": 1.639268856391272e-07,
+        "repair_within_tolerance": true,
+        "violated_operation": "horizontal displacement sign negation (u -> -u)"
+      },
+      "family": "horizontal_flip",
+      "field": "linear_axis",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 2700,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 7.760323506181202,
+        "mean_epe": 6.553330326887332,
+        "p95_epe": 7.639624204146375,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "horizontal_flip__linear_axis__generic_mask",
+      "interior": {
+        "bad_correspondences": 1872,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1872,
+        "margin_px": 4,
+        "max_epe": 7.596663435625524,
+        "mean_epe": 6.553330320774035,
+        "p95_epe": 7.514833400347683,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1872
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "family": "horizontal_flip",
+      "field": "linear_axis",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 1.666346751853889e-07,
+        "mean_epe": 8.98573178346028e-08,
+        "p95_epe": 1.3974304614938235e-07,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "horizontal_flip__linear_axis__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1872,
+        "margin_px": 4,
+        "max_epe": 1.639268856391272e-07,
+        "mean_epe": 9.138607844451969e-08,
+        "p95_epe": 1.4145256605801043e-07,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1872
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "diagnosis": {
+        "candidate_max_epe": {
+          "identity": 7.665534071402946,
+          "negate_dx": 1.6314179493717556e-07,
+          "negate_dy": 9.352537262484049,
+          "offset_crop_origin": 7.665534071402946,
+          "scale_xy": 7.665534071402946
+        },
+        "diagnosed_description": "negate horizontal displacement component (u -> -u)",
+        "diagnosed_operation": "negate_dx",
+        "diagnosis_correct": true,
+        "expected_operation": "negate_dx",
+        "repair_max_epe": 1.6314179493717556e-07,
+        "repair_within_tolerance": true,
+        "violated_operation": "horizontal displacement sign negation (u -> -u)"
+      },
+      "family": "horizontal_flip",
+      "field": "linear_cross",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 2700,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 7.778816210801782,
+        "mean_epe": 7.155764788490577,
+        "p95_epe": 7.722175141102362,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "horizontal_flip__linear_cross__generic_mask",
+      "interior": {
+        "bad_correspondences": 1924,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 7.665534071402946,
+        "mean_epe": 7.155764785626691,
+        "p95_epe": 7.6372136557625225,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "family": "horizontal_flip",
+      "field": "linear_cross",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 1.6314179493717556e-07,
+        "mean_epe": 9.014409189657195e-08,
+        "p95_epe": 1.4168826461270027e-07,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "horizontal_flip__linear_cross__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 1.6314179493717556e-07,
+        "mean_epe": 9.14861843611804e-08,
+        "p95_epe": 1.4270296911276023e-07,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "diagnosis": {
+        "candidate_max_epe": {
+          "identity": 5.134766042824559,
+          "negate_dx": 8.069162793760889,
+          "negate_dy": 5.953174072197449e-08,
+          "offset_crop_origin": 5.134766042824559,
+          "scale_xy": 5.134766042824559
+        },
+        "diagnosed_description": "negate vertical displacement component (v -> -v)",
+        "diagnosed_operation": "negate_dy",
+        "diagnosis_correct": true,
+        "expected_operation": "negate_dy",
+        "repair_max_epe": 5.953174072197449e-08,
+        "repair_within_tolerance": true,
+        "violated_operation": "vertical displacement sign negation (v -> -v)"
+      },
+      "family": "vertical_flip",
+      "field": "constant_translation",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 2700,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 5.134766042824559,
+        "mean_epe": 5.13476604282456,
+        "p95_epe": 5.134766042824559,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "vertical_flip__constant_translation__generic_mask",
+      "interior": {
+        "bad_correspondences": 1924,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 5.134766042824559,
+        "mean_epe": 5.134766042824561,
+        "p95_epe": 5.134766042824559,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "family": "vertical_flip",
+      "field": "constant_translation",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 5.953174072197449e-08,
+        "mean_epe": 5.953174050545025e-08,
+        "p95_epe": 5.953174072197449e-08,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "vertical_flip__constant_translation__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 5.953174072197449e-08,
+        "mean_epe": 5.953174049914808e-08,
+        "p95_epe": 5.953174072197449e-08,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "diagnosis": {
+        "candidate_max_epe": {
+          "identity": 7.307364909708512,
+          "negate_dx": 10.540724703634426,
+          "negate_dy": 1.6392688441285925e-07,
+          "offset_crop_origin": 7.307364909708512,
+          "scale_xy": 7.307364909708512
+        },
+        "diagnosed_description": "negate vertical displacement component (v -> -v)",
+        "diagnosed_operation": "negate_dy",
+        "diagnosis_correct": true,
+        "expected_operation": "negate_dy",
+        "repair_max_epe": 1.6392688441285925e-07,
+        "repair_within_tolerance": true,
+        "violated_operation": "vertical displacement sign negation (v -> -v)"
+      },
+      "family": "vertical_flip",
+      "field": "linear_axis",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 2700,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 7.442229864823525,
+        "mean_epe": 6.700471912329786,
+        "p95_epe": 7.374797387266015,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "vertical_flip__linear_axis__generic_mask",
+      "interior": {
+        "bad_correspondences": 1872,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1872,
+        "margin_px": 4,
+        "max_epe": 7.307364909708512,
+        "mean_epe": 6.717330055561019,
+        "p95_epe": 7.273648670929759,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1872
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "family": "vertical_flip",
+      "field": "linear_axis",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 1.666346751853889e-07,
+        "mean_epe": 8.985731770467517e-08,
+        "p95_epe": 1.3974304614938235e-07,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "vertical_flip__linear_axis__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1872,
+        "margin_px": 4,
+        "max_epe": 1.6392688441285925e-07,
+        "mean_epe": 9.138607828494035e-08,
+        "p95_epe": 1.4145256672763108e-07,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1872
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "diagnosis": {
+        "candidate_max_epe": {
+          "identity": 5.35812846489455,
+          "negate_dx": 9.352537262484049,
+          "negate_dy": 1.631417962109187e-07,
+          "offset_crop_origin": 5.35812846489455,
+          "scale_xy": 5.35812846489455
+        },
+        "diagnosed_description": "negate vertical displacement component (v -> -v)",
+        "diagnosed_operation": "negate_dy",
+        "diagnosis_correct": true,
+        "expected_operation": "negate_dy",
+        "repair_max_epe": 1.631417962109187e-07,
+        "repair_within_tolerance": true,
+        "violated_operation": "vertical displacement sign negation (v -> -v)"
+      },
+      "family": "vertical_flip",
+      "field": "linear_cross",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 2700,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 5.4458804284406614,
+        "mean_epe": 4.7987089879928035,
+        "p95_epe": 5.3811632927405215,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "vertical_flip__linear_cross__generic_mask",
+      "interior": {
+        "bad_correspondences": 1924,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 5.35812846489455,
+        "mean_epe": 4.798708988909797,
+        "p95_epe": 5.314252363912201,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "family": "vertical_flip",
+      "field": "linear_cross",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 1.631417962109187e-07,
+        "mean_epe": 9.014409200913916e-08,
+        "p95_epe": 1.4168826461270027e-07,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "vertical_flip__linear_cross__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 1.631417962109187e-07,
+        "mean_epe": 9.148618444999152e-08,
+        "p95_epe": 1.4270296911276023e-07,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "diagnosis": {
+        "candidate_max_epe": {
+          "identity": 12.008698984666648,
+          "negate_dx": 16.138325468813246,
+          "negate_dy": 16.61439023488538,
+          "offset_crop_origin": 12.008698984666648,
+          "scale_xy": 2.2222460096610336e-07
+        },
+        "diagnosed_description": "scale components independently by resize factors (sx, sy)",
+        "diagnosed_operation": "scale_xy",
+        "diagnosis_correct": true,
+        "expected_operation": "scale_xy",
+        "repair_max_epe": 2.2222460096610336e-07,
+        "repair_within_tolerance": true,
+        "violated_operation": "per-axis displacement scaling (u*sx, v*sy)"
+      },
+      "family": "anisotropic_resize",
+      "field": "constant_translation",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 2700,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 12.008698984666648,
+        "mean_epe": 12.00869898466664,
+        "p95_epe": 12.008698984666646,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "anisotropic_resize__constant_translation__generic_mask",
+      "interior": {
+        "bad_correspondences": 1924,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 12.008698984666648,
+        "mean_epe": 12.008698984666639,
+        "p95_epe": 12.008698984666646,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        240,
+        192
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "family": "anisotropic_resize",
+      "field": "constant_translation",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 2.2222460096610336e-07,
+        "mean_epe": 2.2222458750367978e-07,
+        "p95_epe": 2.2222459734379698e-07,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "anisotropic_resize__constant_translation__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 2.2222460096610336e-07,
+        "mean_epe": 2.2222458731429978e-07,
+        "p95_epe": 2.2222459734379698e-07,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        240,
+        192
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "diagnosis": {
+        "candidate_max_epe": {
+          "identity": 16.471175402457856,
+          "negate_dx": 21.08144931452869,
+          "negate_dy": 23.201024304041596,
+          "offset_crop_origin": 16.471175402457856,
+          "scale_xy": 1.4850051359726056e-06
+        },
+        "diagnosed_description": "scale components independently by resize factors (sx, sy)",
+        "diagnosed_operation": "scale_xy",
+        "diagnosis_correct": true,
+        "expected_operation": "scale_xy",
+        "repair_max_epe": 1.4850051359726056e-06,
+        "repair_within_tolerance": true,
+        "violated_operation": "per-axis displacement scaling (u*sx, v*sy)"
+      },
+      "family": "anisotropic_resize",
+      "field": "linear_axis",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 2700,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 16.785999292555687,
+        "mean_epe": 14.936042297947724,
+        "p95_epe": 16.28095001991664,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "anisotropic_resize__linear_axis__generic_mask",
+      "interior": {
+        "bad_correspondences": 1872,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1872,
+        "margin_px": 4,
+        "max_epe": 16.471175402457856,
+        "mean_epe": 14.961131811781529,
+        "p95_epe": 16.05675023924244,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1872
+      },
+      "output_shape": [
+        240,
+        192
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "family": "anisotropic_resize",
+      "field": "linear_axis",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 1.5191293226085826e-06,
+        "mean_epe": 6.445957705947827e-07,
+        "p95_epe": 1.2678107586702282e-06,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "anisotropic_resize__linear_axis__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1872,
+        "margin_px": 4,
+        "max_epe": 1.4850051359726056e-06,
+        "mean_epe": 6.558782270730619e-07,
+        "p95_epe": 1.2415799687117866e-06,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1872
+      },
+      "output_shape": [
+        240,
+        192
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "diagnosis": {
+        "candidate_max_epe": {
+          "identity": 13.175681062294357,
+          "negate_dx": 18.70507442526815,
+          "negate_dy": 17.808601143460656,
+          "offset_crop_origin": 13.175681062294357,
+          "scale_xy": 1.3071558367568583e-06
+        },
+        "diagnosed_description": "scale components independently by resize factors (sx, sy)",
+        "diagnosed_operation": "scale_xy",
+        "diagnosis_correct": true,
+        "expected_operation": "scale_xy",
+        "repair_max_epe": 1.3071558367568583e-06,
+        "repair_within_tolerance": true,
+        "violated_operation": "per-axis displacement scaling (u*sx, v*sy)"
+      },
+      "family": "anisotropic_resize",
+      "field": "linear_cross",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 2700,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 13.384335501858535,
+        "mean_epe": 11.983707613927114,
+        "p95_epe": 13.014698262419804,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "anisotropic_resize__linear_cross__generic_mask",
+      "interior": {
+        "bad_correspondences": 1924,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 13.175681062294357,
+        "mean_epe": 11.980378043610703,
+        "p95_epe": 12.86549286467997,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        240,
+        192
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "family": "anisotropic_resize",
+      "field": "linear_cross",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 1.3071558367568583e-06,
+        "mean_epe": 5.059714925702042e-07,
+        "p95_epe": 9.480456191900694e-07,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "anisotropic_resize__linear_cross__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 1.3071558367568583e-06,
+        "mean_epe": 5.229071274478512e-07,
+        "p95_epe": 9.847903462867543e-07,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        240,
+        192
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "diagnosis": {
+        "candidate_max_epe": {
+          "identity": 5.385164777934041,
+          "negate_dx": 11.40138158105894,
+          "negate_dy": 8.712341040581125,
+          "offset_crop_origin": 3.046837211286005e-07,
+          "scale_xy": 5.385164777934041
+        },
+        "diagnosed_description": "add crop origin delta (o1 - o2) to components",
+        "diagnosed_operation": "offset_crop_origin",
+        "diagnosis_correct": true,
+        "expected_operation": "offset_crop_origin",
+        "repair_max_epe": 3.046837211286005e-07,
+        "repair_within_tolerance": true,
+        "violated_operation": "crop-origin offset adjustment (f + (o1 - o2))"
+      },
+      "family": "independent_crop",
+      "field": "constant_translation",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 1333,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1333,
+        "margin_px": 0,
+        "max_epe": 5.385164777934041,
+        "mean_epe": 5.38516477793404,
+        "p95_epe": 5.385164777934041,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1333
+      },
+      "id": "independent_crop__constant_translation__generic_mask",
+      "interior": {
+        "bad_correspondences": 805,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1232,
+        "destination_marker_matched": 805,
+        "margin_px": 4,
+        "max_epe": 5.385164777934041,
+        "mean_epe": 5.3851647779340395,
+        "p95_epe": 5.385164777934041,
+        "source_marker_matched": 1232,
+        "valid_correspondences": 805
+      },
+      "output_shape": [
+        36,
+        52
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "family": "independent_crop",
+      "field": "constant_translation",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1333,
+        "margin_px": 0,
+        "max_epe": 3.046837211286005e-07,
+        "mean_epe": 3.046837197262335e-07,
+        "p95_epe": 3.046837211286005e-07,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1333
+      },
+      "id": "independent_crop__constant_translation__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1232,
+        "destination_marker_matched": 805,
+        "margin_px": 4,
+        "max_epe": 3.046837211286005e-07,
+        "mean_epe": 3.0468371973386537e-07,
+        "p95_epe": 3.046837211286005e-07,
+        "source_marker_matched": 1232,
+        "valid_correspondences": 805
+      },
+      "output_shape": [
+        36,
+        52
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "diagnosis": {
+        "candidate_max_epe": {
+          "identity": 5.385164955508748,
+          "negate_dx": 12.3909022502534,
+          "negate_dy": 7.145747872419748,
+          "offset_crop_origin": 5.658517821546925e-07,
+          "scale_xy": 5.385164955508748
+        },
+        "diagnosed_description": "add crop origin delta (o1 - o2) to components",
+        "diagnosed_operation": "offset_crop_origin",
+        "diagnosis_correct": true,
+        "expected_operation": "offset_crop_origin",
+        "repair_max_epe": 5.658517821546925e-07,
+        "repair_within_tolerance": true,
+        "violated_operation": "crop-origin offset adjustment (f + (o1 - o2))"
+      },
+      "family": "independent_crop",
+      "field": "linear_axis",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 1462,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1462,
+        "margin_px": 0,
+        "max_epe": 5.385164955508748,
+        "mean_epe": 5.3851648078780014,
+        "p95_epe": 5.385164917867496,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1462
+      },
+      "id": "independent_crop__linear_axis__generic_mask",
+      "interior": {
+        "bad_correspondences": 910,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1232,
+        "destination_marker_matched": 910,
+        "margin_px": 4,
+        "max_epe": 5.385164955508748,
+        "mean_epe": 5.385164820233318,
+        "p95_epe": 5.385164920942852,
+        "source_marker_matched": 1232,
+        "valid_correspondences": 910
+      },
+      "output_shape": [
+        36,
+        52
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "family": "independent_crop",
+      "field": "linear_axis",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1462,
+        "margin_px": 0,
+        "max_epe": 5.69832263026558e-07,
+        "mean_epe": 2.4555678890483265e-07,
+        "p95_epe": 5.227007748832248e-07,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1462
+      },
+      "id": "independent_crop__linear_axis__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1232,
+        "destination_marker_matched": 910,
+        "margin_px": 4,
+        "max_epe": 5.658517821546925e-07,
+        "mean_epe": 2.482456251225868e-07,
+        "p95_epe": 5.129887670415497e-07,
+        "source_marker_matched": 1232,
+        "valid_correspondences": 910
+      },
+      "output_shape": [
+        36,
+        52
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "diagnosis": {
+        "candidate_max_epe": {
+          "identity": 5.385164951016935,
+          "negate_dx": 12.598729137796424,
+          "negate_dy": 8.73358041942986,
+          "offset_crop_origin": 6.788365540281965e-07,
+          "scale_xy": 5.385164951016935
+        },
+        "diagnosed_description": "add crop origin delta (o1 - o2) to components",
+        "diagnosed_operation": "offset_crop_origin",
+        "diagnosis_correct": true,
+        "expected_operation": "offset_crop_origin",
+        "repair_max_epe": 6.788365540281965e-07,
+        "repair_within_tolerance": true,
+        "violated_operation": "crop-origin offset adjustment (f + (o1 - o2))"
+      },
+      "family": "independent_crop",
+      "field": "linear_cross",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 1333,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1333,
+        "margin_px": 0,
+        "max_epe": 5.385164957262982,
+        "mean_epe": 5.3851648078021785,
+        "p95_epe": 5.385164920795083,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1333
+      },
+      "id": "independent_crop__linear_cross__generic_mask",
+      "interior": {
+        "bad_correspondences": 805,
+        "bad_fraction": 1.0,
+        "candidate_correspondences": 1232,
+        "destination_marker_matched": 805,
+        "margin_px": 4,
+        "max_epe": 5.385164951016935,
+        "mean_epe": 5.385164808508198,
+        "p95_epe": 5.385164917680085,
+        "source_marker_matched": 1232,
+        "valid_correspondences": 805
+      },
+      "output_shape": [
+        36,
+        52
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "family": "independent_crop",
+      "field": "linear_cross",
+      "frames_identical_across_paths": true,
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1333,
+        "margin_px": 0,
+        "max_epe": 6.788365540281965e-07,
+        "mean_epe": 3.0382652277188897e-07,
+        "p95_epe": 5.805282336910653e-07,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1333
+      },
+      "id": "independent_crop__linear_cross__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1232,
+        "destination_marker_matched": 805,
+        "margin_px": 4,
+        "max_epe": 6.788365540281965e-07,
+        "mean_epe": 3.4164762923205137e-07,
+        "p95_epe": 5.865618097111644e-07,
+        "source_marker_matched": 1232,
+        "valid_correspondences": 805
+      },
+      "output_shape": [
+        36,
+        52
+      ],
+      "path": "vector_aware"
+    }
+  ],
+  "environment": {
+    "albumentations": "2.0.8",
+    "albumentations_runtime": "2.0.8",
+    "cv2_runtime": "4.11.0",
+    "numpy": "2.2.6",
+    "opencv-python-headless": "4.11.0.86",
+    "python": "3.12.13"
+  },
+  "evaluation_region": {
+    "description": "Source pixel p, its analytic endpoint p+f(p), transformed output coordinates and output grid are all at least 4 px from their respective frame boundaries; marker checks are enforced.",
+    "endpoint_tolerance_px": 0.001,
+    "fault_bad_epe_px": 1.0,
+    "fault_bad_fraction": 0.9,
+    "margin_px": 4
+  },
+  "extra_controls": [
+    {
+      "control_kind": "identity",
+      "family": "identity",
+      "field": "constant_translation",
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 5.953174160240763e-08,
+        "mean_epe": 5.953174062284133e-08,
+        "p95_epe": 5.953174160240763e-08,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "identity__constant_translation__generic_mask",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 5.953174160240763e-08,
+        "mean_epe": 5.9531740546739065e-08,
+        "p95_epe": 5.95317411342471e-08,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "control_kind": "identity",
+      "family": "identity",
+      "field": "linear_axis",
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 1.666346751853889e-07,
+        "mean_epe": 8.98573178694741e-08,
+        "p95_epe": 1.3974304614938235e-07,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "identity__linear_axis__generic_mask",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1872,
+        "margin_px": 4,
+        "max_epe": 1.639268856391272e-07,
+        "mean_epe": 9.138607844507506e-08,
+        "p95_epe": 1.4145256605801043e-07,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1872
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "control_kind": "identity",
+      "family": "identity",
+      "field": "constant_translation",
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 5.953174160240763e-08,
+        "mean_epe": 5.953174062284133e-08,
+        "p95_epe": 5.953174160240763e-08,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "identity__constant_translation__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1924,
+        "destination_marker_matched": 1924,
+        "margin_px": 4,
+        "max_epe": 5.953174160240763e-08,
+        "mean_epe": 5.9531740546739065e-08,
+        "p95_epe": 5.95317411342471e-08,
+        "source_marker_matched": 1924,
+        "valid_correspondences": 1924
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "control_kind": "identity",
+      "family": "identity",
+      "field": "linear_axis",
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 2700,
+        "destination_marker_matched": 2700,
+        "margin_px": 0,
+        "max_epe": 1.666346751853889e-07,
+        "mean_epe": 8.98573178694741e-08,
+        "p95_epe": 1.3974304614938235e-07,
+        "source_marker_matched": 2700,
+        "valid_correspondences": 2700
+      },
+      "id": "identity__linear_axis__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1872,
+        "destination_marker_matched": 1872,
+        "margin_px": 4,
+        "max_epe": 1.639268856391272e-07,
+        "mean_epe": 9.138607844507506e-08,
+        "p95_epe": 1.4145256605801043e-07,
+        "source_marker_matched": 1872,
+        "valid_correspondences": 1872
+      },
+      "output_shape": [
+        48,
+        64
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "control_kind": "common_origin_crop",
+      "family": "common_origin_crop",
+      "field": "constant_translation",
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1700,
+        "destination_marker_matched": 1426,
+        "margin_px": 0,
+        "max_epe": 5.953174072197449e-08,
+        "mean_epe": 5.953174050824903e-08,
+        "p95_epe": 5.953174072197449e-08,
+        "source_marker_matched": 1700,
+        "valid_correspondences": 1426
+      },
+      "id": "common_origin_crop__constant_translation__generic_mask",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1092,
+        "destination_marker_matched": 874,
+        "margin_px": 4,
+        "max_epe": 5.953174072197449e-08,
+        "mean_epe": 5.953174051253425e-08,
+        "p95_epe": 5.953174072197449e-08,
+        "source_marker_matched": 1092,
+        "valid_correspondences": 874
+      },
+      "output_shape": [
+        34,
+        50
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "control_kind": "common_origin_crop",
+      "family": "common_origin_crop",
+      "field": "linear_axis",
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1700,
+        "destination_marker_matched": 1380,
+        "margin_px": 0,
+        "max_epe": 1.639268856391272e-07,
+        "mean_epe": 8.887376011404906e-08,
+        "p95_epe": 1.4021618836375527e-07,
+        "source_marker_matched": 1700,
+        "valid_correspondences": 1380
+      },
+      "id": "common_origin_crop__linear_axis__generic_mask",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1092,
+        "destination_marker_matched": 836,
+        "margin_px": 4,
+        "max_epe": 1.639268856391272e-07,
+        "mean_epe": 9.608590195224729e-08,
+        "p95_epe": 1.4640217091083883e-07,
+        "source_marker_matched": 1092,
+        "valid_correspondences": 836
+      },
+      "output_shape": [
+        34,
+        50
+      ],
+      "path": "generic_mask"
+    },
+    {
+      "control_kind": "common_origin_crop",
+      "family": "common_origin_crop",
+      "field": "constant_translation",
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1700,
+        "destination_marker_matched": 1426,
+        "margin_px": 0,
+        "max_epe": 5.953174072197449e-08,
+        "mean_epe": 5.953174050824903e-08,
+        "p95_epe": 5.953174072197449e-08,
+        "source_marker_matched": 1700,
+        "valid_correspondences": 1426
+      },
+      "id": "common_origin_crop__constant_translation__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1092,
+        "destination_marker_matched": 874,
+        "margin_px": 4,
+        "max_epe": 5.953174072197449e-08,
+        "mean_epe": 5.953174051253425e-08,
+        "p95_epe": 5.953174072197449e-08,
+        "source_marker_matched": 1092,
+        "valid_correspondences": 874
+      },
+      "output_shape": [
+        34,
+        50
+      ],
+      "path": "vector_aware"
+    },
+    {
+      "control_kind": "common_origin_crop",
+      "family": "common_origin_crop",
+      "field": "linear_axis",
+      "full": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1700,
+        "destination_marker_matched": 1380,
+        "margin_px": 0,
+        "max_epe": 1.639268856391272e-07,
+        "mean_epe": 8.887376011404906e-08,
+        "p95_epe": 1.4021618836375527e-07,
+        "source_marker_matched": 1700,
+        "valid_correspondences": 1380
+      },
+      "id": "common_origin_crop__linear_axis__vector_aware",
+      "interior": {
+        "bad_correspondences": 0,
+        "bad_fraction": 0.0,
+        "candidate_correspondences": 1092,
+        "destination_marker_matched": 836,
+        "margin_px": 4,
+        "max_epe": 1.639268856391272e-07,
+        "mean_epe": 9.608590195224729e-08,
+        "p95_epe": 1.4640217091083883e-07,
+        "source_marker_matched": 1092,
+        "valid_correspondences": 836
+      },
+      "output_shape": [
+        34,
+        50
+      ],
+      "path": "vector_aware"
+    }
+  ],
+  "fixture": {
+    "coordinate_encoding": "R=x, G=y, B=(67*frame_id + 3*x + 5*y) % 256",
+    "fields": [
+      {
+        "coeffs": [
+          3.112296811842067,
+          0.0,
+          0.0,
+          2.567382991905979,
+          0.0,
+          0.0
+        ],
+        "description": "affine constant displacement (nonzero dx, dy)",
+        "name": "constant_translation"
+      },
+      {
+        "coeffs": [
+          2.6731685678561146,
+          0.02045751145911085,
+          0.0,
+          -2.9287825102183334,
+          0.0,
+          -0.01685813788764002
+        ],
+        "description": "axis-dependent linear displacement with opposite vertical sign",
+        "name": "linear_axis"
+      },
+      {
+        "coeffs": [
+          3.2663566860510644,
+          0.0,
+          0.014160259390419351,
+          2.0757687668366325,
+          0.010969007713157933,
+          0.0
+        ],
+        "description": "cross-coordinate linear displacement with seeded slopes",
+        "name": "linear_cross"
+      }
+    ],
+    "frame_height": 48,
+    "frame_width": 64
+  },
+  "oracle_audit": {
+    "allowed_imports": [
+      "numpy"
+    ],
+    "dynamic_probe": {
+      "blocked_modules": [
+        "albumentations",
+        "cv2",
+        "flowendpoint.transforms",
+        "flowendpoint.pipelines",
+        "flowendpoint.evaluation",
+        "flowendpoint.diagnosis"
+      ],
+      "passed": true,
+      "sample_expected_flow": [
+        [
+          [
+            8.3,
+            8.5,
+            9.560000000000002
+          ],
+          [
+            8.4,
+            8.920000000000002,
+            9.5
+          ]
+        ],
+        [
+          [
+            -1.0999999999999996,
+            -1.1750000000000003,
+            -1.8049999999999997
+          ],
+          [
+            -1.3999999999999986,
+            -1.4450000000000003,
+            -1.7000000000000028
+          ]
+        ]
+      ]
+    },
+    "dynamic_probe_passed": true,
+    "forbidden_imports": [],
+    "forbidden_references": [],
+    "imports": [
+      "numpy"
+    ],
+    "oracle_dependency_violations": 0,
+    "oracle_path": "src/flowendpoint/oracle.py",
+    "oracle_sha256": "1310e24a1c3e1b89982132a728a1e0157f501f885568d39be4a95b7f9fc584ff"
+  },
+  "paths": [
+    "generic_mask",
+    "vector_aware"
+  ],
+  "recipes": {
+    "anisotropic_resize": {
+      "expected_operation": "scale_xy",
+      "recipe": "Resize both frames to 192x240 (sx=3, sy=5); resample flow with bilinear interpolation using the pixel-center inverse map and scale components independently: (u', v') = (3u, 5v).",
+      "violated_operation": "per-axis displacement scaling (u*sx, v*sy)"
+    },
+    "horizontal_flip": {
+      "expected_operation": "negate_dx",
+      "recipe": "Apply HorizontalFlip to both frames and flip flow spatially; negate the x component after flipping: (u', v') = (-u, v).",
+      "violated_operation": "horizontal displacement sign negation (u -> -u)"
+    },
+    "independent_crop": {
+      "expected_operation": "offset_crop_origin",
+      "recipe": "Crop frame0 at origin (8, 6) and frame1 at origin (3, 4) with 52x36 output; crop flow to frame0's grid and add the origin delta (8-3, 6-4) = (5, 2): (u', v') = (u + 5, v + 2).",
+      "violated_operation": "crop-origin offset adjustment (f + (o1 - o2))"
+    },
+    "vertical_flip": {
+      "expected_operation": "negate_dy",
+      "recipe": "Apply VerticalFlip to both frames and flip flow spatially; negate the y component after flipping: (u', v') = (u, -v).",
+      "violated_operation": "vertical displacement sign negation (v -> -v)"
+    }
+  },
+  "repeat": {
+    "repeat_equal": true,
+    "run1_canonical_sha256": "04cc3b04a9385efc739b6cf1eeb3ae5dfd778e8f375e71257b78ce1eeec21254",
+    "run2_canonical_sha256": "04cc3b04a9385efc739b6cf1eeb3ae5dfd778e8f375e71257b78ce1eeec21254"
+  },
+  "schema_version": "flowendpoint-gate-evidence-v1",
+  "seed": 1729,
+  "transform_specs": [
+    {
+      "expected_operation": "negate_dx",
+      "family": "horizontal_flip",
+      "kind": "flip",
+      "output_height": 48,
+      "output_width": 64,
+      "recipe": "Apply HorizontalFlip to both frames and flip flow spatially; negate the x component after flipping: (u', v') = (-u, v).",
+      "t1_op": {
+        "axis": "horizontal",
+        "kind": "flip",
+        "width": 64
+      },
+      "t2_op": {
+        "axis": "horizontal",
+        "kind": "flip",
+        "width": 64
+      },
+      "violated_operation": "horizontal displacement sign negation (u -> -u)"
+    },
+    {
+      "expected_operation": "negate_dy",
+      "family": "vertical_flip",
+      "kind": "flip",
+      "output_height": 48,
+      "output_width": 64,
+      "recipe": "Apply VerticalFlip to both frames and flip flow spatially; negate the y component after flipping: (u', v') = (u, -v).",
+      "t1_op": {
+        "axis": "vertical",
+        "height": 48,
+        "kind": "flip"
+      },
+      "t2_op": {
+        "axis": "vertical",
+        "height": 48,
+        "kind": "flip"
+      },
+      "violated_operation": "vertical displacement sign negation (v -> -v)"
+    },
+    {
+      "expected_operation": "scale_xy",
+      "family": "anisotropic_resize",
+      "kind": "resize",
+      "output_height": 240,
+      "output_width": 192,
+      "recipe": "Resize both frames to 192x240 (sx=3, sy=5); resample flow with bilinear interpolation using the pixel-center inverse map and scale components independently: (u', v') = (3u, 5v).",
+      "t1_op": {
+        "kind": "resize",
+        "sx": 3.0,
+        "sy": 5.0
+      },
+      "t2_op": {
+        "kind": "resize",
+        "sx": 3.0,
+        "sy": 5.0
+      },
+      "violated_operation": "per-axis displacement scaling (u*sx, v*sy)"
+    },
+    {
+      "expected_operation": "offset_crop_origin",
+      "family": "independent_crop",
+      "kind": "crop",
+      "output_height": 36,
+      "output_width": 52,
+      "recipe": "Crop frame0 at origin (8, 6) and frame1 at origin (3, 4) with 52x36 output; crop flow to frame0's grid and add the origin delta (8-3, 6-4) = (5, 2): (u', v') = (u + 5, v + 2).",
+      "t1_op": {
+        "kind": "crop",
+        "ox": 8,
+        "oy": 6
+      },
+      "t2_op": {
+        "kind": "crop",
+        "ox": 3,
+        "oy": 4
+      },
+      "violated_operation": "crop-origin offset adjustment (f + (o1 - o2))"
+    }
+  ]
+}

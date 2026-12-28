@@ -1,0 +1,122 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "Exercise four transformation families \u00d7 three displacement fields \u00d7 two implementation paths, with at least 256 valid interior correspondences per case.",
+      "id": "S1",
+      "observed": {
+        "cases": 24,
+        "min_valid_correspondences": 805
+      },
+      "passed": true,
+      "threshold": {
+        "cases": 24,
+        "min_valid_correspondences": 256
+      }
+    },
+    {
+      "description": "Detect all 12 deliberately incorrect generic-target pipelines. Each exhibits at least one pixel of endpoint error on at least 90% of its evaluated correspondences.",
+      "id": "S2",
+      "observed": {
+        "faults_detected": 12,
+        "min_bad_fraction": 1.0
+      },
+      "passed": true,
+      "threshold": {
+        "faults_detected": 12,
+        "min_bad_fraction": 0.9
+      }
+    },
+    {
+      "description": "All 12 vector-aware controls have maximum endpoint error at most 0.001 pixels on the declared interior evaluation region.",
+      "id": "S3",
+      "observed": {
+        "control_cases": 12,
+        "control_max_epe": 1.4850051359726056e-06
+      },
+      "passed": true,
+      "threshold": {
+        "control_cases": 12,
+        "control_max_epe": 0.001
+      }
+    },
+    {
+      "description": "Correctly identify the violated component operation in all 12 failing cases and verify that the corrected pipeline reduces maximum endpoint error to at most 0.001 pixels.",
+      "id": "S4",
+      "observed": {
+        "diagnosis_correct": 12,
+        "repair_max_epe": 1.4850051359726056e-06
+      },
+      "passed": true,
+      "threshold": {
+        "diagnosis_correct": 12,
+        "repair_max_epe": 0.001
+      }
+    },
+    {
+      "description": "Pass eight identity and common-origin crop controls without false alarms, with identical canonical reports on two executions.",
+      "id": "S5",
+      "observed": {
+        "extra_controls": 8,
+        "false_positives": 0,
+        "repeat_equal": true
+      },
+      "passed": true,
+      "threshold": {
+        "extra_controls": 8,
+        "false_positives": 0,
+        "repeat_equal": true
+      }
+    }
+  ],
+  "environment": {
+    "albumentations": "2.0.8",
+    "albumentations_runtime": "2.0.8",
+    "cv2_runtime": "4.11.0",
+    "numpy": "2.2.6",
+    "opencv-python-headless": "4.11.0.86",
+    "python": "3.12.13"
+  },
+  "evidence_canonical_sha256": "04cc3b04a9385efc739b6cf1eeb3ae5dfd778e8f375e71257b78ce1eeec21254",
+  "gate_passed": true,
+  "gate_spec": "GATE.md",
+  "kill_criteria": [
+    {
+      "description": "Kill if any apparent failure disappears once out-of-bounds correspondences and interpolation-border effects are excluded, measured by border_only_failures > 0.",
+      "id": "K1",
+      "observed": {
+        "apparent_failures_full": 12,
+        "apparent_failures_interior": 12,
+        "border_only_failures": 0,
+        "border_only_ids": []
+      },
+      "triggered": false
+    },
+    {
+      "description": "Kill if the checker needs the implementation under test to calculate its expected displacement, measured by oracle_dependency_violations > 0.",
+      "id": "K2",
+      "observed": {
+        "dynamic_probe_passed": true,
+        "forbidden_imports": [],
+        "forbidden_references": [],
+        "oracle_dependency_violations": 0
+      },
+      "triggered": false
+    },
+    {
+      "description": "Kill if any valid vector-aware control exceeds the error tolerance or a supported fault family cannot be diagnosed.",
+      "id": "K3",
+      "observed": {
+        "control_over_tolerance": 0,
+        "diagnosed_fault_families": 4,
+        "supported_fault_families": 4,
+        "undiagnosed_family_names": [],
+        "undiagnosed_fault_families": 0
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "schema_version": "flowendpoint-gate-report-v1",
+  "seed": 1729
+}
